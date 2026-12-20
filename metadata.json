@@ -1,0 +1,6 @@
+{
+  "name": "Cube Racer - Run To Escape",
+  "description": "High-speed 3D neon arcade endless runner. Dodge obstacles, collect coins, activate power-ups, unlock 9 glowing cubes, and escape across 8 cyber worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

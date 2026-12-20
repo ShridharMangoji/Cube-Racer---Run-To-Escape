@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Cube Racer - Run To Escape</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_levels">LEVELS</string>
+    <string name="action_shop">SHOP</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_main_menu">MAIN MENU</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_home">HOME</string>
+    <string name="action_next_level">NEXT LEVEL</string>
+    <string name="action_back">BACK</string>
+    <string name="action_select">SELECT</string>
+    <string name="action_upgrade">UPGRADE</string>
+    <string name="title_level_select">LEVEL SELECT</string>
+    <string name="title_paused">PAUSED</string>
+    <string name="title_garage">CUBE GARAGE</string>
+    <string name="title_game_over">GAME OVER</string>
+    <string name="title_level_complete">LEVEL COMPLETE!</string>
+    <string name="loading_label">LOADING...</string>
+    <string name="cd_cube_mascot">Cube Racer Mascot</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_close_button">Close</string>
+    <string name="cd_previous_cube">Previous cube</string>
+    <string name="cd_next_cube">Next cube</string>
+    <string name="cd_coin_icon">Coins</string>
+    <string name="cd_gem_icon">Gems</string>
+    <string name="cd_heart_icon">Life remaining</string>
+    <string name="ad_label">AD</string>
+    <string name="ad_app_id">ca-app-pub-6160291948538914~7414096872</string>
+</resources>
